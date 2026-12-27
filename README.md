@@ -1,0 +1,2 @@
+# AIProofForSociety
+借助AI技术对人文社科观点编写数学证明
